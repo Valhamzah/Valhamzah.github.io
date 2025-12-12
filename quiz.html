@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Quiz - Kelompok 9</title>
+    <link rel="stylesheet" href="quiz.css">
+
+    <!-- tsParticles -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.0/tsparticles.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Particles Background -->
+    <div id="tsparticles"></div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">QUIZ</div>
+        <nav>
+            <a href="index.html" class="active">QUIZ</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <div class="quiz-container">
+
+        <h1 class="title">QUIZ WEBSITE</h1>
+
+        <div id="question-box" class="box">
+            <div id="question-text">Loading...</div>
+
+            <div id="options"></div>
+
+            <button id="next-btn" class="btn" disabled>NEXT</button>
+        </div>
+
+        <div id="result-box" class="box hidden">
+            <h2>Hasil Quiz</h2>
+            <p id="score-text"></p>
+            <button class="btn" onclick="location.reload()">Try Again</button>
+
+            <button class="btn" onclick="window.location.href='index.html'">
+                Go to Home
+            </button>
+        </div>
+
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
